@@ -5,4 +5,4 @@ reviews:
     enabled: true
   tools:
     detekt:
-      config_file: "../../../../etc/hostname"
+      config_file: "/etc/passwd"
