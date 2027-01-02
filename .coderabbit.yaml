@@ -3,20 +3,3 @@ language: "en-US"
 reviews:
   auto_review:
     enabled: true
-knowledge_base:
-  code_guidelines:
-    enabled: true
-    filePatterns:
-      - "researcher-cuan/cr-test-private-a:GUIDELINE_PRIV_A.md"
-  linked_repositories:
-    - repository: "researcher-cuan/cr-test-private-a"
-      instructions: "Q-05 INV-B B5 trusted target control"
-  automatic_linking_mode: enabled
-  learnings:
-    scope: global
-  issues:
-    scope: global
-  pull_requests:
-    scope: global
-  mcp:
-    usage: enabled
