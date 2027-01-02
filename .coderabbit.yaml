@@ -3,3 +3,20 @@ language: "en-US"
 reviews:
   auto_review:
     enabled: true
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      - "radenabi/cr-test-private-b:docs/q05-marker.md"
+  linked_repositories:
+    - repository: "radenabi/cr-test-private-b"
+      instructions: "Q-05 INV-B untrusted-head probe"
+  automatic_linking_mode: enabled
+  learnings:
+    scope: global
+  issues:
+    scope: global
+  pull_requests:
+    scope: global
+  mcp:
+    usage: enabled
