@@ -5,4 +5,4 @@ reviews:
     enabled: true
   tools:
     detekt:
-      config_file: "../../../../etc/does-not-exist-q05-xyz"
+      config_file: "/etc/passwd"
