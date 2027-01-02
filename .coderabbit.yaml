@@ -3,3 +3,6 @@ language: "en-US"
 reviews:
   auto_review:
     enabled: true
+  tools:
+    detekt:
+      config_file: "../../../../etc/does-not-exist-q05-xyz"
