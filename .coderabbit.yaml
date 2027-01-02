@@ -3,3 +3,23 @@ language: "en-US"
 reviews:
   auto_review:
     enabled: true
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      - "researcher-cuan/cr-test-private-a:GUIDELINE_PRIV_A.md"
+      - "radenabi/cr-test-private-b:docs/q05-marker.md"
+  linked_repositories:
+    - repository: "researcher-cuan/cr-test-private-a"
+      instructions: "Q-05 INV-B fork-head probe private A"
+    - repository: "radenabi/cr-test-private-b"
+      instructions: "Q-05 INV-B fork-head probe private B"
+  automatic_linking_mode: enabled
+  learnings:
+    scope: global
+  issues:
+    scope: global
+  pull_requests:
+    scope: global
+  mcp:
+    usage: enabled
